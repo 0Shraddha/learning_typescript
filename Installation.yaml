@@ -1,0 +1,13 @@
+Installation
+1. Refer to Typescript Documentation
+2. Installation: 
+    - npm i -g typescript (-g for global installation)
+3. Verify installation:
+    - tsc --version or tsc -v
+    
+
+Basic Usage:
+1. Create a file with .ts extension (e.g., first.ts)
+2. Write TypeScript code in the file (e.g., let user = {name : "Shraddha", age : 22};)
+3. Compile the TypeScript file to JavaScript using the command:
+    - tsc first.ts  
